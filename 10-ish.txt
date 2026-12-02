@@ -1,0 +1,16 @@
+// Online C compiler (editor)
+// Write and run C online using this editor.
+
+#include <stdio.h>
+
+int main() {
+    int yosh, i=1;
+    printf("yoshingizni kiriting");
+    scanf("%d", &yosh);
+    while(i<=yosh){
+        printf("%d\n", i);
+        i++;
+    }
+
+    return 0;
+}
